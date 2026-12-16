@@ -1,0 +1,8 @@
+# Cloudflare Pages: app-only routes are served by the single-page-app shell.
+# Public pages are prerendered HTML files and are served directly.
+/login              /__spa-fallback.html  200
+/checkout           /__spa-fallback.html  200
+/dashboard          /__spa-fallback.html  200
+/dashboard/*        /__spa-fallback.html  200
+/admin              /__spa-fallback.html  200
+/admin/*            /__spa-fallback.html  200

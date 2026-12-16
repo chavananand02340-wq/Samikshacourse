@@ -1,0 +1,32 @@
+{
+  // Cloudflare Worker: the academy API, served on the same domain as the site at /api/*.
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "samiksha-academy-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+
+  // Route the API under the site's own domain so the login cookie stays first-party.
+  // Uncomment and set the real domain when it is decided.
+  // "routes": [{ "pattern": "academy.example.com/api/*", "zone_name": "example.com" }],
+
+  // Neon Postgres through Hyperdrive (connection pooling close to the Worker).
+  // Create it with: npx wrangler hyperdrive create academy-db --connection-string="<Neon pooled URL>"
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "REPLACE_WITH_HYPERDRIVE_ID",
+      "localConnectionString": "postgres://academy:academy@localhost:5432/academy"
+    }
+  ],
+
+  // Public, non-secret settings. Secrets go in `wrangler secret put` (see .dev.vars.example).
+  "vars": {
+    "SITE_URL": "http://localhost:5173",
+    "EMAIL_FROM": "Samiksha Shinde Academy <no-reply@example.com>",
+    "CONTACT_TO_EMAIL": "hello@example.com",
+    "SES_REGION": "ap-south-1",
+    "OWNER_EMAILS": ""
+  }
+}
