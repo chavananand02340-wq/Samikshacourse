@@ -1,0 +1,46 @@
+{
+  "_note": "Launch placeholder content. Samiksha edits the live values in Admin > Course and class. Items marked TBC are open questions in the blueprint.",
+  "course": {
+    "slug": "vedic-astrology-foundations",
+    "title": "Foundations of Vedic Astrology",
+    "subtitle": "A one-day live intensive with Samiksha Shinde",
+    "description": "Learn to read a birth chart the way it has been taught for centuries: the twelve houses, the nine grahas, the signs and the nakshatras, brought together in one patient, structured day. This class is for sincere beginners and for those who have read a little and want a clear foundation.",
+    "outcomes": [
+      "Draw and read a North Indian birth chart with confidence",
+      "Understand the role of each of the twelve houses (bhavas)",
+      "Know the nature of the nine grahas and how they combine",
+      "Recognise the signs (rashis) and the 27 nakshatras",
+      "Read a simple chart end to end, with Samiksha's method"
+    ],
+    "syllabus": [
+      { "title": "Opening: how Jyotish sees a life", "summary": "The purpose of a chart, ethics of reading, and how to study without fear." },
+      { "title": "The twelve houses", "summary": "Kendra, trikona, dusthana and upachaya houses, and what each house holds." },
+      { "title": "The nine grahas", "summary": "Natural benefics and malefics, friendships, dignity, and karakas." },
+      { "title": "Signs and nakshatras", "summary": "The twelve rashis, their lords, and an introduction to the 27 nakshatras." },
+      { "title": "Putting it together", "summary": "Reading a sample chart step by step, followed by open questions." }
+    ],
+    "faqs": [
+      { "q": "Do I need any prior knowledge?", "a": "No. The class starts from the beginning. A notebook and a pen are all you need." },
+      { "q": "Is the class live or recorded?", "a": "It is taught live, inside this website. After the class, enrolled students can watch the recording for the access period shown on this page." },
+      { "q": "Can I ask questions during the class?", "a": "Yes. A text question panel sits beside the video. Samiksha answers questions during planned pauses." },
+      { "q": "Will I need Zoom or any app?", "a": "No. You watch inside this website on your phone or laptop. Nothing to install." },
+      { "q": "What if my internet drops?", "a": "The player reconnects by itself. If you miss a part, the recording will be available after the class." }
+    ],
+    "pricePaise": 499900,
+    "priceIncludesGst": true,
+    "recordingAccessDays": 30,
+    "status": "published"
+  },
+  "batch": {
+    "name": "Launch batch",
+    "startsAt": "2027-02-14T04:30:00.000Z",
+    "seatLimit": 100,
+    "enrolmentClosesAt": "2027-02-13T18:30:00.000Z",
+    "status": "open"
+  },
+  "liveSession": {
+    "title": "Foundations of Vedic Astrology: live intensive",
+    "scheduledStart": "2027-02-14T04:30:00.000Z",
+    "durationMinutes": 300
+  }
+}

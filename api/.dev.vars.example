@@ -1,0 +1,25 @@
+# Copy to .dev.vars for local development. Never commit .dev.vars.
+# In production set each with: npx wrangler secret put <NAME>
+
+# Long random string, e.g. `openssl rand -base64 32`
+BETTER_AUTH_SECRET=change-me-to-a-long-random-string
+
+# Amazon SES (leave empty locally: emails, including login codes, are printed to the console)
+SES_ACCESS_KEY_ID=
+SES_SECRET_ACCESS_KEY=
+
+# Cloudflare Turnstile secret (leave empty locally to skip the check)
+TURNSTILE_SECRET_KEY=
+
+# Comma-separated emails that become Owner on first sign-in (can also be set as a var)
+OWNER_EMAILS=you@example.com
+
+# Phase 2 and later (not used yet):
+# RAZORPAY_KEY_ID=
+# RAZORPAY_KEY_SECRET=
+# RAZORPAY_WEBHOOK_SECRET=
+# MUX_TOKEN_ID=
+# MUX_TOKEN_SECRET=
+# MUX_SIGNING_KEY_ID=
+# MUX_SIGNING_PRIVATE_KEY=
+# MUX_WEBHOOK_SECRET=
